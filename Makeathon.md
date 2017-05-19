@@ -42,13 +42,17 @@ Es gilt beachten, dass Änderungen in den Bibliotheken vorgenommen wurden und da
 
 
 ### Einrichten einer I²C-Verbindung zum LIS3DH-Sensor
-Das „Feather M0 Adalogger“ nutzt die Pins SCL (21) und SDA (20) für die Schnittstelle. Diese sind mit den gleichnamigen Pins des LIS3DH-Sensors elektrisch zu kontaktieren. Mit einem der Programmierbeispiele wie z.B. …/Adafruit_LIS3DH-master/examples/acceldemo.ino, kann so durch einfache Anpassung der Pinbelegung des Programm-Codes der Sensors ausgelesen werden.
+Das „Feather M0 Adalogger“ nutzt die Pins SCL (21) und SDA (20) für die Schnittstelle. Diese sind mit den gleichnamigen Pins des LIS3DH-Sensors elektrisch zu kontaktieren:
+* Feather M0: SCL (21) -> LIS3DH: SCL
+* Feather M0: SDA (20) -> LIS3DH: SDA
+
+Mit einem der Programmierbeispiele wie z.B. …/Adafruit_LIS3DH-master/examples/acceldemo.ino, kann so durch einfache Anpassung der Pinbelegung des Programm-Codes der Sensors ausgelesen werden. Des Weiteren ist darauf zu achten, dass „#define Serial SerialUSB“ durch „#define Serial Serial“ ersetz und „Adafruit_LIS3DH lis“ nach der verwendeten Schnittstelle ausgewählt wurde.
 
 
 ### Einrichten einer SPI-Verbindung zum LIS3DH-Sensor
-Um eine SPI-Verbindung aufzubauen sind folgende Pins elektrisch leitend zu verbinden:
+Um eine SPI-Verbindung aufzubauen sind folgende Pins elektrisch leitend miteinander zu verbinden:
 * Feather M0: MISO (22) -> LIS3DH: SCL
-* Feather M0: MOSI (23) -> LIS3DH: SDO
+* Feather M0: MOSI (23) -> LIS3DH: SDA
 * Feather M0: SCK (24) -> LIS3DH: SDO
 * Feather M0: 5 (5) -> LIS3DH: CS
 
