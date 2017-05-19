@@ -56,4 +56,4 @@ Um eine SPI-Verbindung aufzubauen sind folgende Pins elektrisch leitend miteinan
 * Feather M0: SCK (24) -> LIS3DH: SDO
 * Feather M0: 5 (5) -> LIS3DH: CS
 
-Als Chip-Select (CS) kann dabei ein beliebiger I/O-Pin des Entwicklungsboard verwendet werden. Bei Verwendung von Programmierbeispielen sind entsprechend die Pin-Belegungen anzupassen. Des Weiteren ist darauf zu achten, dass „#define Serial SerialUSB“ durch „#define Serial Serial“ ersetzt und „Adafruit_LIS3DH lis“ nach der verwendeten Schnittstelle ausgewählt wurde. Ein bereits angepasstes Code-Beispiel findet sich [hier](Makeathon/accel_SC.ino).
+Als Chip-Select (CS) kann dabei ein beliebiger I/O-Pin des Entwicklungsboard verwendet werden. Bei Verwendung von Programmierbeispielen sind entsprechend die Pin-Belegungen anzupassen. Des Weiteren ist darauf zu achten, dass „#define Serial SerialUSB“ durch „#define Serial Serial“ ersetzt und „Adafruit_LIS3DH lis“ nach der verwendeten Schnittstelle ausgewählt wurde. Ein bereits angepasstes Code-Beispiel findet sich [hier](https://github.com/Fraunhofer-LBF/Makeathon/blob/master/accel_SC.ino).
