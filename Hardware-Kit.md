@@ -1,6 +1,6 @@
 Die notwendigen Hardwarekomponenten die für den schematisch dargestellten Aufbau aus der nachfolgenden Abbildung erforderlich sind, werden für das Projekt [Makeathon](https://github.com/Fraunhofer-LBF/Makeathon/projects) zur Verfügung gestellten.
 
-![makeathon_vorbereitung_uebersicht](https://cloud.githubusercontent.com/assets/28532329/26310555/76a6335e-3f01-11e7-85fc-bf5279405ca3.jpg)
+![hardware_uebersicht](https://cloud.githubusercontent.com/assets/28532329/26349358/c0b42ccc-3faf-11e7-9c8f-e8e94a94399b.jpg)
 
 
 Hardwarekomponenten:
