@@ -5,8 +5,11 @@ Die notwendigen Hardwarekomponenten die für den schematisch dargestellten Aufba
 
 Hardwarekomponenten:
 * Entwicklungsboard [„Feather M0 Adalogger“]( https://learn.adafruit.com/adafruit-feather-m0-adalogger/overview) ([Pinbelegung](https://learn.adafruit.com/adafruit-feather-m0-adalogger/pinouts))
+* Feather Stacking Header Kit
 * Beschleunigungssensor [„LIS3DH“](https://www.adafruit.com/product/2809)
 * microSD-Karte
+* microSD-Kartenleser
 * Start/Stop Button
 * Akku
-* Etc.
+* Widerstands-Kit
+* Steckplatine mit Verbindungskabeln
