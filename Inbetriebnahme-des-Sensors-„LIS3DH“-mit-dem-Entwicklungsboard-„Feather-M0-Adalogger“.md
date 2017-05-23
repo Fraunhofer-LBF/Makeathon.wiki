@@ -1,4 +1,3 @@
-# Inbetriebnahme des Sensors „LIS3DH“ mit dem Entwicklungsboard „Feather M0 Adalogger“
 Zur Inbetriebnahme des Sensors „LIS3DH“ mit dem Entwicklungsboard „Feather M0 Adalogger“ ist die Arduino IDE empfehlenswert. Hier gibt es bereits vom Board- bzw. Sensor-Hersteller Adafruid verschiedene Bibliotheken und vorprogrammierte Beispiele. Im Folgenden wird detailliert erläutert wie mit der Arduino IDE das Entwicklungsboard „Feather M0 Adalogger“ mit dem „LIS3DH“ Sensor in Betrieb genommen werden kann.
 
 ## Installation und Einrichtung der Arduino IDE
