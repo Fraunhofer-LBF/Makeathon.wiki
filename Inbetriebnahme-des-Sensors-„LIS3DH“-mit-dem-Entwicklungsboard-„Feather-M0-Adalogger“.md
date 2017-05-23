@@ -42,18 +42,20 @@ Es gilt zu beachten, dass Änderungen in den Bibliotheken vorgenommen wurden und
 
 
 ### Einrichten einer I²C-Verbindung zum LIS3DH-Sensor
+Am Board sind bereits für die I²C-Schnittstelle Pins vorkonfiguriert, optional können auch andere Pins verwendet werden, um so eine Software-I²C-Schnittstelle einzurichten. Allerding weisen die vorkonfiguriert Pins eine bessere Performance auf und sollten daher verwendet werden.
 Das „Feather M0 Adalogger“ nutzt die Pins SCL (Pin-Nummer: 21) und SDA (Pin-Nummer: 20) für die Schnittstelle. Diese sind mit den gleichnamigen Pins des LIS3DH-Sensors elektrisch zu kontaktieren:
 * Feather M0: SCL (21) -> LIS3DH: SCL
 * Feather M0: SDA (20) -> LIS3DH: SDA
 
-Mit einem der Programmierbeispiele wie z.B. **…/Adafruit_LIS3DH-master/examples/acceldemo.ino** kann so, durch einfache Anpassung der Pin-Belegung im Programm-Code, der Sensor ausgelesen werden. Des Weiteren ist darauf zu achten, dass „#define Serial SerialUSB“ durch „#define Serial Serial“ ersetzt und „Adafruit_LIS3DH lis“ nach der verwendeten Schnittstelle ausgewählt wurde.
+Mit einem der Programmierbeispiele wie z.B. **…/Adafruit_LIS3DH-master/examples/acceldemo.ino** kann so mit wenigen Anpassungen der Sensor ausgelesen werden. Es ist darauf zu achten, dass „#define Serial SerialUSB“ durch „#define Serial Serial“ ersetzt und „Adafruit_LIS3DH lis“ nach der Hardware-I²C-Schnittselle ausgewählt wurde.
 
 
 ### Einrichten einer SPI-Verbindung zum LIS3DH-Sensor
+Am Board sind bereits für die SPI-Schnittstelle Pins vorkonfiguriert, optional können auch andere Pins verwendet werden, um so eine Software-SPI-Schnittstelle einzurichten. Allerding weisen die vorkonfiguriert Pins eine bessere Performance auf und sollten daher verwendet werden.
 Um eine SPI-Verbindung aufzubauen sind folgende Pins elektrisch leitend miteinander zu verbinden:
 * Feather M0: MISO (22) -> LIS3DH: SCL
 * Feather M0: MOSI (23) -> LIS3DH: SDA
 * Feather M0: SCK (24) -> LIS3DH: SDO
 * Feather M0: 5 (5) -> LIS3DH: CS
 
-Als Chip-Select (CS) kann dabei ein beliebiger I/O-Pin des Entwicklungsboard verwendet werden. Bei Verwendung von Programmierbeispielen sind entsprechend die Pin-Belegungen anzupassen. Des Weiteren ist darauf zu achten, dass „#define Serial SerialUSB“ durch „#define Serial Serial“ ersetzt und „Adafruit_LIS3DH lis“ nach der verwendeten Schnittstelle ausgewählt wurde. Ein bereits angepasstes Code-Beispiel findet sich [hier](https://github.com/Fraunhofer-LBF/Makeathon/blob/master/accel_SC.ino).
+Als Chip-Select (CS) kann dabei ein beliebiger I/O-Pin des Entwicklungsboard verwendet werden. Bei Verwendung von Programmierbeispielen ist daher die Pin-Belegungen anzupassen. Des Weiteren ist darauf zu achten, dass „#define Serial SerialUSB“ durch „#define Serial Serial“ ersetzt und „Adafruit_LIS3DH lis“ nach der Hardware-SPI-Schnittstelle ausgewählt wurde. Ein bereits angepasstes Code-Beispiel findet sich [hier](https://github.com/Fraunhofer-LBF/OpenAdaptronik/blob/master/accel_SC.ino).
